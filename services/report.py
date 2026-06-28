@@ -1,0 +1,1 @@
+from services.report_service import generate_infrastructure_report

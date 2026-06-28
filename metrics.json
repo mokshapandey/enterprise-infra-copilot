@@ -1,0 +1,44 @@
+{
+  "environment": "production",
+  "timestamp": "2026-06-27T21:50:00+05:30",
+  "servers": [
+    {
+      "name": "web-01",
+      "cpu_percent": 82,
+      "memory_percent": 74,
+      "disk_percent": 68,
+      "status": "running"
+    },
+    {
+      "name": "api-01",
+      "cpu_percent": 91,
+      "memory_percent": 86,
+      "disk_percent": 72,
+      "status": "running"
+    },
+    {
+      "name": "db-01",
+      "cpu_percent": 64,
+      "memory_percent": 89,
+      "disk_percent": 93,
+      "status": "running"
+    }
+  ],
+  "services": [
+    {
+      "name": "payment-api",
+      "status": "healthy",
+      "latency_ms": 180
+    },
+    {
+      "name": "reporting-worker",
+      "status": "degraded",
+      "latency_ms": 620
+    }
+  ],
+  "alerts": [
+    "High CPU usage on api-01",
+    "High disk usage on db-01",
+    "Increased latency on reporting-worker"
+  ]
+}
